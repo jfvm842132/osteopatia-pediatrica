@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Osteopatia Pediátrica João Martins",
+  "short_name": "JM Pediatria",
+  "description": "Guia de saúde do bebé e da criança, com base em normas clínicas internacionais. Baby and child health guide based on international clinical guidelines.",
+  "lang": "pt-PT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1B4A7A",
+  "categories": ["health", "medical", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
